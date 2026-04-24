@@ -4,6 +4,7 @@ namespace Observer_Pattern
 {
     public interface IObserver
     { 
-        public void update (Subject s)  ;
+        //mudança, interface agora exige o objeto data como parâmetro
+        public void update (DataMeasuring data)  ;
     }
 }

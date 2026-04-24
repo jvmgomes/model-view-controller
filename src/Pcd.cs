@@ -37,17 +37,31 @@ namespace Observer_Pattern
         public void setTemp(double temp)
         {
             this.temp = temp;
-            notifyUniversities();
         }
         public void setPh(double ph)
         {
             this.ph = ph;
-            notifyUniversities();
         }
         public void setUmid(double umid_ar)
         {
             this.umid_ar = umid_ar;
-            notifyUniversities();
+        }
+
+        public void novaMedicao(double temp, double ph, double umid)
+        {
+            this.temp = temp;
+            this.ph = ph;
+            this.umid_ar = umid;
+
+            var data = new DataMeasuring
+            {
+                RiverName = riverName,
+                Temp = temp,
+                Ph = ph,
+                Umid = umid_ar
+            };
+
+            notifyUniversities(data);
         }
     }
 }

@@ -4,7 +4,7 @@ namespace Observer_Pattern
 {   
     public class University : IObserver
     {
-        private string universityName;
+        private string universityName = "";
 
         public University(String name)
         {
@@ -20,18 +20,14 @@ namespace Observer_Pattern
         {
             return universityName;
         }
-        public void update (Subject s)
+        //mudança, agora o sistema busca de uma classe que organiza as informações do rio e cada rio possui um objeto data
+        public void update (DataMeasuring data)
         {
-            Pcd river = (Pcd) s;
-
-            double temp = river.getTemp();
-            double ph = river.getPh();
-            double umid_ar = river.getUmid();
             Console.WriteLine("Medições da " + universityName);
-            Console.WriteLine("Rio monitorado: " + river.getRiverName());
-            Console.WriteLine("Temperatura Celsius: " + temp);
-            Console.WriteLine("Ph da água: " + ph);
-            Console.WriteLine("Umidade do ar: " + umid_ar + "%");
+            Console.WriteLine("Rio monitorado: " + data.RiverName);
+            Console.WriteLine("Temperatura Celsius: " + data.Temp);
+            Console.WriteLine("Ph da água: " + data.Ph);
+            Console.WriteLine("Umidade do ar: " + data.Umid + "%");
             Console.WriteLine("\n");
         
         

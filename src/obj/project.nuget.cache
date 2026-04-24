@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "zEPVt+tKZCw=",
+  "dgSpecHash": "zmSUh5/Hf4g=",
   "success": true,
-  "projectFilePath": "C:\\Ws\\projoo\\Observer-Pattern\\src\\Observer-Pattern.csproj",
+  "projectFilePath": "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\Observer-Pattern.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

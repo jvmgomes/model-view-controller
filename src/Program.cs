@@ -19,9 +19,11 @@ namespace Observer_Pattern
 
             // -----------------------------
             // mudando informações
-            tapajos.setPh(7.0);
-            solimoes.setUmid(80.0);
-            negro.setTemp(20.0);
+            var sistema = new SistemaMonitoramento();
+
+            sistema.coletarDados(tapajos);
+            sistema.coletarDados(negro);
+            sistema.coletarDados(solimoes);
         }
     }
 }

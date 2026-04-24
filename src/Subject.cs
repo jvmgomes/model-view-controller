@@ -17,12 +17,14 @@ namespace Observer_Pattern
         {
             universities.Remove(university);
         }
-
-        public void notifyUniversities()
+        // mudança, agora o objeto data, de cada rio é passado como parâmetro, assim atualizamos os observers com os dados e não com o subject
+        //além disso é manifestado aqui a relação de inversão de controle, quando há uma nova medição é chamado notifyUniverisities, o observer é notificado
+        // acontecendo a inversão de controle, à medida que eles são notificados, os observers não consultam o subject
+        public void notifyUniversities(DataMeasuring data)
         {
             foreach (IObserver obs in universities)
             {
-                obs.update(this);
+                obs.update(data);
             }
         }
     }

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Ws\\projoo\\Observer-Pattern\\src\\Observer-Pattern.csproj": {}
+    "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\Observer-Pattern.csproj": {}
   },
   "projects": {
-    "C:\\Ws\\projoo\\Observer-Pattern\\src\\Observer-Pattern.csproj": {
+    "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\Observer-Pattern.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Ws\\projoo\\Observer-Pattern\\src\\Observer-Pattern.csproj",
+        "projectUniqueName": "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\Observer-Pattern.csproj",
         "projectName": "Observer-Pattern",
-        "projectPath": "C:\\Ws\\projoo\\Observer-Pattern\\src\\Observer-Pattern.csproj",
+        "projectPath": "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\Observer-Pattern.csproj",
         "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Ws\\projoo\\Observer-Pattern\\src\\obj\\",
+        "outputPath": "C:\\Ws\\projoo\\Inversion-Of-Control-Pattern\\Observer-Pattern\\src\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
