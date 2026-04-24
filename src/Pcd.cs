@@ -47,6 +47,7 @@ namespace Observer_Pattern
             this.umid_ar = umid_ar;
         }
 
+        //mudança, agora novaMedição chama notifyUniversities, gerando consistencia de dados, antes os próprios sets faziam isso
         public void novaMedicao(double temp, double ph, double umid)
         {
             this.temp = temp;
